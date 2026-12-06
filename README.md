@@ -12,7 +12,7 @@ Jupyter notebooks for data cleaning, baseline modeling, multimodal fusion, end-t
 | `jobbertFusion_multiseed.ipynb` | Multimodal XGBoost fusion with `jjzha/jobbert-base-cased` mean-pooled embeddings across seeds `42`, `49`, `56`; exports the deployed model (`seed=49`). |
 | `mean_pooling_bert_multiseed.ipynb` | End-to-end fine-tuned `bert-base-cased` with mean pooling and dual `[log_mid, log_width]` regression head across seeds `42`, `49`, `56`. |
 | `mean_pooling_jobbert_multiseed.ipynb` | End-to-end fine-tuned `jjzha/jobbert-base-cased` with mean pooling and dual `[log_mid, log_width]` regression head across seeds `42`, `49`, `56`. |
-| `new_xgboostfusion_salary.ipynb` | Single-seed JobBERT + XGBoost fusion prototype with TreeSHAP feature attribution and artifact export. |
+
 
 ## Experimental Setup
 
