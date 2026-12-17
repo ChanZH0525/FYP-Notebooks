@@ -13,12 +13,6 @@ Jupyter notebooks for data cleaning, baseline modeling, multimodal fusion, end-t
 | `mean_pooling_bert_multiseed.ipynb` | End-to-end fine-tuned `bert-base-cased` with mean pooling and dual `[log_mid, log_width]` regression head across seeds `42`, `49`, `56`. |
 | `mean_pooling_jobbert_multiseed.ipynb` | End-to-end fine-tuned `jjzha/jobbert-base-cased` with mean pooling and dual `[log_mid, log_width]` regression head across seeds `42`, `49`, `56`. |
 
-## Datasets
-
-| File | Description |
-| :--- | :--- |
-| `jobstreet_all_job_dataset kaggle.csv` | Raw Kaggle JobStreet dataset (69,024 rows, 11 columns); input to `FYP_Cleaning_&_Preprocessing.ipynb`. |
-| `df_labeled_cleaned_with_exp.csv` | Cleaned, salary-labeled dataset with extracted experience features (28,960 rows, 20 columns); input to all modeling notebooks. |
 
 ## Experimental Setup
 
